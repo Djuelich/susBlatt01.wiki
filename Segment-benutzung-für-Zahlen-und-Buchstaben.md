@@ -1,9 +1,7 @@
-Segmentverteilung und die Bitreihenfolge:
-   A
- F   B
-   G 
- E   C
-   D
+Segmentverteilung und die Bitreihenfolge: 
+DCBA*EGF
+
+
 
 Bit: 0bDCBA*EGF         Beispiel 0 = 0b11110101 = A+B+C+D+E+F
 * = Sonderzeichen
